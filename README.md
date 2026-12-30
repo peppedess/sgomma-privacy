@@ -1,6 +1,6 @@
 # Sgomma GP: informativa sulla privacy
 
-Ultimo aggiornamento: 30 dicembre 2026. Riguarda l'app **Sgomma GP** (`it.peppedess.sgomma`), pubblicata da peppedess.
+Ultimo aggiornamento: 30 dicembre 2026. Riguarda l'app **Sgomma GP** (`it.peppedess.sgomma`), pubblicata su Google Play dallo sviluppatore **the_labs** (peppedess).
 
 **In breve:** lo sviluppatore non riceve nessun dato. Il gioco non ha pubblicità, statistiche, account, acquisti né server.
 
@@ -31,7 +31,7 @@ Per domande scrivi all'indirizzo email indicato nella scheda di Sgomma GP sul Pl
 
 # Sgomma GP: privacy policy
 
-Last updated: December 30, 2026. This covers the **Sgomma GP** app (`it.peppedess.sgomma`), published by peppedess.
+Last updated: December 30, 2026. This covers the **Sgomma GP** app (`it.peppedess.sgomma`), published on Google Play by the developer **the_labs** (peppedess).
 
 **In short:** the developer receives no data. The game has no ads, analytics, accounts, purchases or servers.
 
